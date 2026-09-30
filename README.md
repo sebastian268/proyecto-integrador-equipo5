@@ -1,9 +1,17 @@
 # Proyecto integrador - Equipo 5
-<<<<<<< HEAD
+
 Nombre del proyecto: nombre 2
-=======
+
 Nombre del proyecto: Apuestas TOP G
->>>>>>> b381c05d6cffb874f84be38a81223bce4be08368
+
+
+Nombre del proyecto: nombre2
+
+Nombre del proyecto: nombre
+
+Nombre del proyecto: Apuestas TOP G
+
+
 ## Estructura
 - docs/ux: entregables de UX
 - docs/ui: entregables de UI
