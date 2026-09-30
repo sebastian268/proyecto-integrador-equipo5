@@ -1,5 +1,5 @@
 # Proyecto integrador - Equipo 5
-Nombre del proyecto: por definir
+Nombre del proyecto: Apuestas TOP G
 ## Estructura
 - docs/ux: entregables de UX
 - docs/ui: entregables de UI
