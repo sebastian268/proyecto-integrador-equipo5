@@ -6,7 +6,4 @@ Ejemplo: Agrega guion de entrevista para el cliente
 Siempre hacer git pull antes de empezar y antes de subir.
 
 ## Responsabilidades
-(cada integrante agrega su sección abajo)
-git add docs/equipo/acuerdos.md
-git commit -m "Crea acuerdos de trabajo del equipo"
-git push
+Omar López: Opciones del usuario
