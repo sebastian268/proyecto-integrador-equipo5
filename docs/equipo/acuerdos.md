@@ -8,4 +8,5 @@ Siempre hacer git pull antes de empezar y antes de subir.
 ## Responsabilidades
 Omar López: Opciones del usuario
 Esteban Osuna: Investigación y Definición.
-Santiago Castellanos: Protoipado y diseño.
+Santiago Castellanos: Prototipado y diseño.
+Sebastián Acosta: Prueba e implementación
