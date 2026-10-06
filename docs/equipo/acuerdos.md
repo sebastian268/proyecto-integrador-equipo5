@@ -7,3 +7,4 @@ Siempre hacer git pull antes de empezar y antes de subir.
 
 ## Responsabilidades
 Omar López: Opciones del usuario
+Esteban Osuna: Investigación y Definición.
