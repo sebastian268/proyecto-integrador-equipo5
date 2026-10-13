@@ -15,4 +15,4 @@ Nombre del proyecto: Apuestas TOP G
 ## Estructura
 - docs/ux: entregables de UX
 - docs/ui: entregables de UI
-- app: código de la plataforma 1
+- app: código de la plataforma 2
