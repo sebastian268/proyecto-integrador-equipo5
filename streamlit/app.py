@@ -12,7 +12,9 @@ def cargar(ruta):
     tickets = pd.read_csv(ruta / "tickets_tiempos.csv", parse_dates=["abierto_utc", "primera_respuesta_persona_utc", "cierre_utc"])
     cuentas = pd.read_csv(ruta / "perfil_cuentas.csv", parse_dates=["fecha_inicio"])
     panel = pd.read_csv(ruta / "panel_mensual.csv")
+    filas_antes = len(tickets)
     tickets = tickets.merge(cuentas[["account_id", "plan", "segmento", "estado", "antiguedad_dias"]], on="account_id", how="left", validate="many_to_one")
+    print("Tickets antes y después de unir:", filas_antes, "→", len(tickets))
     tickets["Mes"] = tickets["abierto_utc"].dt.strftime("%Y-%m")
     tickets["Sin cierre"] = tickets["cierre_utc"].isna()
     tickets["Sin respuesta humana"] = tickets["primera_respuesta_persona_utc"].isna()
@@ -40,6 +42,7 @@ with st.sidebar:
 # Un solo filtro principal para todo el tablero
 filtrados = datos[(datos["Mes"].isin(periodo)) & (datos["plan"].isin(plan)) & (datos["segmento"].isin(segmento))]
 st.title(pagina)
+st.caption("LeadSales · Identifica cuentas que necesitan seguimiento y prioriza la atención de soporte. Tickets abiertos de los meses seleccionados; plan y segmento según el perfil de cuenta.")
 if filtrados.empty:
     st.warning("No hay datos con esos filtros. Amplía la selección.")
     st.stop()
@@ -66,6 +69,8 @@ if pagina == "Inicio":
     with der:
         st.subheader("Cuentas con más tickets")
         st.dataframe(por_cuenta[["account_id", "plan", "Tickets"]].head(5).rename(columns={"account_id": "Cuenta", "plan": "Plan"}), hide_index=True)
+    por_plan = filtrados.groupby("plan", as_index=False)["ticket_id"].count().rename(columns={"plan": "Plan", "ticket_id": "Tickets"})
+    st.plotly_chart(px.bar(por_plan, x="Plan", y="Tickets", title="Tickets por plan"), use_container_width=True)
     with st.expander("Datos de la evolución mensual"):
         st.dataframe(por_mes, hide_index=True)
 
