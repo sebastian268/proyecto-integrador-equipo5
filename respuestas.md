@@ -28,3 +28,23 @@ En algún lugar que no se borre cuando el script se vuelve a ejecutar, o sea fue
 | ¿Hay algo en el wireframe que no supieron construir con st.columns, st.tabs o st.expander? | No |
 
 Colocamos los filtros en la barra lateral para cumplir con los requisitos del laboratorio. Mantuvimos las cuatro pantallas, los indicadores, las gráficas y las tablas de nuestro diseño original.
+
+
+# Laboratorio 10 · Respuestas
+
+## Parte C · Medición del caché
+
+Para realizar el experimento utilizamos time.sleep(2) para simular una carga lenta de los datos. Medimos la primera carga y cambiamos seis veces el filtro de Plan.
+
+| Medición | Sin caché | Con caché |
+|---|---|---|
+| Primera carga | 8.17 s | 4.67 s |
+| Cambio de filtro 1 | 2.80 s | 0.34 s |
+| Cambio de filtro 2 | 2.70 s | 0.28 s |
+| Cambio de filtro 3 | 2.62 s | 0.32 s |
+| Cambio de filtro 4 | 2.52 s | 0.29 s |
+| Cambio de filtro 5 | 2.39 s | 0.29 s |
+| Cambio de filtro 6 | 2.51 s | 0.30 s |
+| Promedio al mover el filtro | 2.59 s | 0.30 s |
+
+**Conclusión:** Nos dimos cuenta de que sin caché se vuelven a cargar los datos cada vez que movemos un filtro. Con caché se reutilizan los datos que ya se habían cargado, lo que redujo aproximadamente un 88.3% el tiempo de respuesta.
