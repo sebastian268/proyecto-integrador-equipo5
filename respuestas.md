@@ -67,3 +67,39 @@ Pudimos construir las cuatro pantallas en ambos frameworks, pero en Dash tuvimos
 ## 4. Con lo visto hasta hoy, ¿con cuál se inclinan? ¿Por qué?
 
 Por el momento nos inclinamos por Streamlit porque es más fácil de utilizar y podemos construir un tablero funcional con menos código. Aunque Dash nos permite personalizar más el diseño, todavía nos falta probar los callbacks para tomar una decisión final.
+
+
+# Laboratorio 12 · Callbacks
+
+## Parte A.3 · Romper las tres reglas a propósito
+
+### 1. Cambiar color por colores en el Input
+
+La aplicación abrió, pero apareció el error "ID not found in layout". Esto pasó porque el identificador colores no existe en el layout y por eso no se mostró el texto del color seleccionado.
+
+### 2. Agregar un segundo Output
+
+Aparecieron los errores "A nonexistent object was used in an Output" e "ID not found in layout". Esto ocurrió porque agregamos una salida llamada salida2 que no existe en la aplicación.
+
+### 3. Cambiar value por options en el Input
+
+No apareció ningún error, pero ahora se mostraban los tres colores disponibles en una lista. Aunque seleccionáramos otro color, el texto seguía siendo el mismo porque options recibe todas las opciones y no el valor seleccionado.
+
+
+## Parte D.1 · Cierre de la bitácora de comparación
+
+### 1. ¿En cuál de las dos escribieron menos código para el mismo resultado?
+
+En Streamlit, porque podemos crear los filtros, indicadores, gráficas y tablas de una manera más sencilla, sin tener que definir tantos componentes y callbacks.
+
+### 2. ¿En cuál entendieron mejor por qué pasaban las cosas?
+
+En Dash, porque con los callbacks podemos identificar qué elemento recibe la información y cuáles se actualizan cuando cambiamos un filtro.
+
+### 3. ¿Qué les dio más problemas en Streamlit? ¿Y en Dash?
+
+En Streamlit nos costó entender por qué se ejecutaba nuevamente todo el código y cómo funcionaba el caché. En Dash fue más complicado entender la conexión entre los Input y Output, además de los errores que aparecen cuando los identificadores no coinciden.
+
+### 4. Pensando en cómo va a crecer su plataforma, ¿con cuál se quedan y por qué?
+
+Nos quedamos con Streamlit porque nuestro proyecto de LeadSales se enfoca principalmente en analizar datos mediante indicadores, filtros, gráficas y tablas. Podemos desarrollar estas funciones con menos código y facilitar que todos los integrantes del equipo puedan hacer modificaciones. Aunque Dash permite personalizar más el diseño, consideramos que Streamlit cubre nuestras necesidades actuales.
