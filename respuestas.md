@@ -48,3 +48,22 @@ Para realizar el experimento utilizamos time.sleep(2) para simular una carga len
 | Promedio al mover el filtro | 2.59 s | 0.30 s |
 
 **Conclusión:** Nos dimos cuenta de que sin caché se vuelven a cargar los datos cada vez que movemos un filtro. Con caché se reutilizan los datos que ya se habían cargado, lo que redujo aproximadamente un 88.3% el tiempo de respuesta.
+
+
+# Laboratorio 11 · Bitácora de comparación
+
+## 1. ¿Qué les resultó más fácil en Dash que en Streamlit?
+
+En Dash fue más fácil acomodar los elementos del tablero, ya que podemos controlar mejor el tamaño de las tarjetas, los espacios y la distribución de las gráficas.
+
+## 2. ¿Qué les resultó más difícil o más lento?
+
+En Dash se necesita escribir más código para hacer lo mismo que en Streamlit. También hay que tener más cuidado con los paréntesis, los corchetes y los estilos.
+
+## 3. ¿Hay algo de su wireframe original que en Streamlit no pudieron construir y en Dash sí?
+
+Pudimos construir las cuatro pantallas en ambos frameworks, pero en Dash tuvimos más libertad para acomodar los elementos y controlar su apariencia.
+
+## 4. Con lo visto hasta hoy, ¿con cuál se inclinan? ¿Por qué?
+
+Por el momento nos inclinamos por Streamlit porque es más fácil de utilizar y podemos construir un tablero funcional con menos código. Aunque Dash nos permite personalizar más el diseño, todavía nos falta probar los callbacks para tomar una decisión final.
